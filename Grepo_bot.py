@@ -1,5 +1,11 @@
+import os
 import discord
 from discord.ext import commands
+from dotenv import load_dotenv
+
+# Charge les variables cachées depuis le fichier .env
+load_dotenv()
+
 
 # ==============================================================================
 # INITIALISATION DU BOT
